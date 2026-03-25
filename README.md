@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Poritosh 👋
 
-<!--
-**Poritosh-Tech/Poritosh-Tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Python & Django Developer  
+🚀 Building APIs and AI-powered applications  
+🧠 Learning Agentic AI (Claude Code, Cursor)
 
-Here are some ideas to get you started:
+## 🔧 Tech Stack
+- Python
+- Django / DRF
+- PostgreSQL
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 Current Focus
+- Building real-world API projects
+- AI-powered development workflow
+
+## 📫 Contact
+- Email: poritoshpal98@gmail.com
